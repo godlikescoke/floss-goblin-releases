@@ -1,8 +1,8 @@
 {
-  "code": 36,
-  "name": "3.15",
+  "code": 37,
+  "name": "3.16",
   "notes": [
-    "Picture patterns with very faint grid lines now import",
-    "Tiny overview pages no longer get mistaken for the chart"
+    "Set the grid yourself: when an import looks wrong or no chart is found, put a grid on the page, drag it into place and choose its columns and rows",
+    "It counts the squares, snaps to the printed lines, and copies itself to the next page"
   ]
 }
