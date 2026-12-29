@@ -1,8 +1,8 @@
 {
-  "code": 39,
-  "name": "3.18",
+  "code": 40,
+  "name": "3.19",
   "notes": [
-    "The red line that marks the middle of a chart no longer turns into backstitch",
-    "DMC 5200 is read as B5200, not Blanc"
+    "Reads French knots that are drawn as circles, when the key lists them",
+    "Every kind of PDF is now believed when it says it has no backstitch"
   ]
 }
