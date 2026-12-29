@@ -1,8 +1,8 @@
 {
-  "code": 40,
-  "name": "3.19",
+  "code": 41,
+  "name": "3.20",
   "notes": [
-    "Reads French knots that are drawn as circles, when the key lists them",
-    "Every kind of PDF is now believed when it says it has no backstitch"
+    "Reads the key and page numbers of PDFs whose lettering is drawn instead of typed",
+    "Those patterns no longer come in with unknown threads and scattered pages"
   ]
 }
