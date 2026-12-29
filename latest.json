@@ -1,8 +1,9 @@
 {
-  "code": 41,
-  "name": "3.20",
+  "code": 42,
+  "name": "3.21",
   "notes": [
-    "Reads the key and page numbers of PDFs whose lettering is drawn instead of typed",
-    "Those patterns no longer come in with unknown threads and scattered pages"
+    "Rotate a chart by quarters, progress included",
+    "The import screen checks its own work against the size and stitch counts in the PDF",
+    "Reads keys whose symbols are saved as separate pictures, and backstitch drawn freehand"
   ]
 }
