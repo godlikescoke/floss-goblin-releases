@@ -1,8 +1,8 @@
 {
-  "code": 37,
-  "name": "3.16",
+  "code": 38,
+  "name": "3.17",
   "notes": [
-    "Set the grid yourself: when an import looks wrong or no chart is found, put a grid on the page, drag it into place and choose its columns and rows",
-    "It counts the squares, snaps to the printed lines, and copies itself to the next page"
+    "Reads charts whose symbols are drawn on colored squares, exactly and much faster",
+    "No more made-up backstitch when a pattern says it has none, and DMC-3 is read as DMC 03"
   ]
 }
