@@ -1,9 +1,8 @@
 {
-  "code": 33,
-  "name": "3.12",
+  "code": 34,
+  "name": "3.13",
   "notes": [
-    "The app can tell you when a new version is out",
-    "Search your patterns by name or thread",
-    "Search your shopping list"
+    "Picture patterns: slanted backstitch over solid symbols, long web threads and lines on top of the bold grid lines are now found",
+    "Importing a file again can add missing backstitch to the copy you have, even if it already has some"
   ]
 }
