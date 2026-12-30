@@ -1,7 +1,7 @@
 {
-  "code": 47,
-  "name": "3.26",
+  "code": 48,
+  "name": "3.27",
   "notes": [
-    "Backstitch that is printed again in grey where two pages overlap no longer adds stray lines in another colour"
+    "Pick the highlight for the thread you are stitching: yellow, orange, coral, pink, purple, blue, aqua or lime"
   ]
 }
