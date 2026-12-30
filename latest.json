@@ -1,7 +1,10 @@
 {
-  "code": 45,
-  "name": "3.24",
+  "code": 46,
+  "name": "3.25",
   "notes": [
-    "Dotted shading over columns repeated from the page before is no longer read as stitches"
+    "The Patterns page shows how many patterns you have, started and finished",
+    "Keys that show symbols as little pictures, or print each one twice, are read",
+    "Two symbols that share a letter no longer become one colour",
+    "Blank pages with stitches hidden off the paper are no longer read as charts"
   ]
 }
