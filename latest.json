@@ -1,9 +1,9 @@
 {
-  "code": 42,
-  "name": "3.21",
+  "code": 43,
+  "name": "3.22",
   "notes": [
-    "Rotate a chart by quarters, progress included",
-    "The import screen checks its own work against the size and stitch counts in the PDF",
-    "Reads keys whose symbols are saved as separate pictures, and backstitch drawn freehand"
+    "PDFs with a photo of the finished piece on the cover no longer spin forever",
+    "Picture PDFs: the stitch counts in the key are used to match symbols to threads, and to double-check the import",
+    "Black-and-white copies of a small chart are skipped"
   ]
 }
