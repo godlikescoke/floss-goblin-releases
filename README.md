@@ -2,7 +2,7 @@
 
 A cross stitch pattern tracker and floss stash for Android. This page holds the finished app; the app looks here for updates.
 
-**[Download the newest version](https://github.com/godlikescoke/floss-goblin-releases/raw/main/floss-goblin-3.27.apk)** · **version 3.27**
+**[Download the newest version](https://github.com/godlikescoke/floss-goblin-releases/raw/main/floss-goblin-3.28.apk)** · **version 3.28**
 
 1. Open the file on your phone.
 2. The first time, Android asks if your browser may install apps. Allow it.
