@@ -1,10 +1,7 @@
 {
-  "code": 46,
-  "name": "3.25",
+  "code": 47,
+  "name": "3.26",
   "notes": [
-    "The Patterns page shows how many patterns you have, started and finished",
-    "Keys that show symbols as little pictures, or print each one twice, are read",
-    "Two symbols that share a letter no longer become one colour",
-    "Blank pages with stitches hidden off the paper are no longer read as charts"
+    "Backstitch that is printed again in grey where two pages overlap no longer adds stray lines in another colour"
   ]
 }
