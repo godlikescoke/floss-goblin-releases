@@ -1,9 +1,7 @@
 {
-  "code": 44,
-  "name": "3.23",
+  "code": 45,
+  "name": "3.24",
   "notes": [
-    "Backstitch drawn as thousands of tiny ticks no longer freezes the import, and dashed and dotted lines get the right thread",
-    "Keys in skinny fonts, keys that are pictures and emoji symbols are read",
-    "Tall patterns cut into pages without numbers are stacked in the right order"
+    "Dotted shading over columns repeated from the page before is no longer read as stitches"
   ]
 }
