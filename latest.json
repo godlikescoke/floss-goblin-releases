@@ -1,9 +1,9 @@
 {
-  "code": 43,
-  "name": "3.22",
+  "code": 44,
+  "name": "3.23",
   "notes": [
-    "PDFs with a photo of the finished piece on the cover no longer spin forever",
-    "Picture PDFs: the stitch counts in the key are used to match symbols to threads, and to double-check the import",
-    "Black-and-white copies of a small chart are skipped"
+    "Backstitch drawn as thousands of tiny ticks no longer freezes the import, and dashed and dotted lines get the right thread",
+    "Keys in skinny fonts, keys that are pictures and emoji symbols are read",
+    "Tall patterns cut into pages without numbers are stacked in the right order"
   ]
 }
