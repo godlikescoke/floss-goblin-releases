@@ -1,7 +1,7 @@
 {
-  "code": 51,
-  "name": "3.30",
+  "code": 52,
+  "name": "3.31",
   "notes": [
-    "Long pattern names wrap, so the Patterns page no longer slides sideways"
+    "Tap a pattern's name in its menu to rename it"
   ]
 }
