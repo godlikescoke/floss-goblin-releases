@@ -1,7 +1,7 @@
 {
-  "code": 52,
-  "name": "3.31",
+  "code": 53,
+  "name": "3.32",
   "notes": [
-    "Tap a pattern's name in its menu to rename it"
+    "New imports get a tidy name: axolotl-in-a-bucket(1) becomes Axolotl in a Bucket"
   ]
 }
