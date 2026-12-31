@@ -1,7 +1,7 @@
 {
-  "code": 58,
-  "name": "3.37",
+  "code": 59,
+  "name": "3.38",
   "notes": [
-    "Naming a pattern: every word starts with a capital"
+    "Tidy all my names is gone from Settings: new imports get tidy names by themselves"
   ]
 }
