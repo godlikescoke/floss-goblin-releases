@@ -1,7 +1,7 @@
 {
-  "code": 50,
-  "name": "3.29",
+  "code": 51,
+  "name": "3.30",
   "notes": [
-    "A new app icon: the goblin, cross-stitched, with backstitch"
+    "Long pattern names wrap, so the Patterns page no longer slides sideways"
   ]
 }
