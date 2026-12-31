@@ -1,7 +1,7 @@
 {
-  "code": 53,
-  "name": "3.32",
+  "code": 54,
+  "name": "3.33",
   "notes": [
-    "New imports get a tidy name: axolotl-in-a-bucket(1) becomes Axolotl in a Bucket"
+    "Settings has a Tidy all my names button, with a before and after"
   ]
 }
