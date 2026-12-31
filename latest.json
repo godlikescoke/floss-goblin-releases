@@ -1,7 +1,7 @@
 {
-  "code": 54,
-  "name": "3.33",
+  "code": 55,
+  "name": "3.34",
   "notes": [
-    "Settings has a Tidy all my names button, with a before and after"
+    "Settings lets you pick light, dark or system default"
   ]
 }
