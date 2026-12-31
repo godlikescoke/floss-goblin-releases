@@ -1,7 +1,7 @@
 {
-  "code": 55,
-  "name": "3.34",
+  "code": 56,
+  "name": "3.35",
   "notes": [
-    "Settings lets you pick light, dark or system default"
+    "Last worked on now goes by what you stitched, not by what you just imported"
   ]
 }
