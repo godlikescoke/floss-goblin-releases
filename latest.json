@@ -1,7 +1,8 @@
 {
-  "code": 59,
-  "name": "3.38",
+  "code": 60,
+  "name": "3.39",
   "notes": [
-    "Tidy all my names is gone from Settings: new imports get tidy names by themselves"
+    "New: the app speaks Dutch. Pick your language under Settings, Language, or let it follow your phone",
+    "In Dutch, sizes are in centimetres"
   ]
 }
