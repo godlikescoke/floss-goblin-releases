@@ -1,7 +1,8 @@
 {
-  "code": 62,
-  "name": "3.41",
+  "code": 63,
+  "name": "3.42",
   "notes": [
-    "A pattern now opens on the thread you were on, cross stitch or backstitch."
+    "Fixed: some PDFs kept loading for ever.",
+    "Search for a thread number in your stash and that very number comes first."
   ]
 }
