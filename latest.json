@@ -1,8 +1,7 @@
 {
-  "code": 63,
-  "name": "3.42",
+  "code": 64,
+  "name": "3.43",
   "notes": [
-    "Fixed: some PDFs kept loading for ever.",
-    "Search for a thread number in your stash and that very number comes first."
+    "New on the Shopping page: which threads help most, with the patterns each one gets ready."
   ]
 }
