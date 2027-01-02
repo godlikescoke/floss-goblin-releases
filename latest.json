@@ -1,7 +1,8 @@
 {
-  "code": 64,
-  "name": "3.43",
+  "code": 65,
+  "name": "3.44",
   "notes": [
-    "New on the Shopping page: which threads help most, with the patterns each one gets ready."
+    "The pattern list stays where you were when you close a pattern.",
+    "An arrow takes you back to the top of a long list."
   ]
 }
