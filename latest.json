@@ -1,8 +1,8 @@
 {
-  "code": 60,
-  "name": "3.39",
+  "code": 61,
+  "name": "3.40",
   "notes": [
-    "New: the app speaks Dutch. Pick your language under Settings, Language, or let it follow your phone",
-    "In Dutch, sizes are in centimetres"
+    "Charts that are plain coloured squares, without symbols, now get their threads from the colour key.",
+    "Backstitch on those charts is read too, including white lines on dark squares."
   ]
 }
