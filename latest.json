@@ -1,8 +1,7 @@
 {
-  "code": 61,
-  "name": "3.40",
+  "code": 62,
+  "name": "3.41",
   "notes": [
-    "Charts that are plain coloured squares, without symbols, now get their threads from the colour key.",
-    "Backstitch on those charts is read too, including white lines on dark squares."
+    "A pattern now opens on the thread you were on, cross stitch or backstitch."
   ]
 }
